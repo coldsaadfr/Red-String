@@ -27,7 +27,7 @@ You need a Mac with Apple silicon (M1 or newer) running macOS 14 Sonoma or later
 2. Double-click it to unzip, then drag **RedString** into your Applications folder.
 3. Open it.
 
-The first time, macOS will probably say it can't verify the app and refuse to open it. That's because I'm not paying Apple for a developer certificate, not because anything's wrong. To get past it:
+The first time, macOS will probably say it can't verify the app and refuse to open it. To get past it:
 
 1. Click **Done** on the warning.
 2. Open **System Settings → Privacy & Security** and scroll down.
@@ -62,4 +62,4 @@ It's a native app written in Swift with SwiftUI. Boards are saved as `.redstring
 
 ## License
 
-I haven't picked a license yet, so for now all rights are reserved.
+Available for all use, I would appreciate you credit me though :)
